@@ -1,6 +1,9 @@
 # KrKr2-Next_fork2
 [WIP] My second fork of KrKr2-Next, based on AveyondFly/KrKr2-Next  
 
+## Based on branch  
+* https://github.com/AveyondFly/KrKr2-Next/tree/c8c8766df5c64614fdd95c4846e44423f7536374  
+
 ## How to build for Ubuntu 25.04 in VMware
 * sudo apt install git lftp gcc g++ make cmake gedit bison pkg-config 
 * sudo apt install libsdl2-dev libboost-dev libboost-locale-dev libfmt-dev libspdlog-dev libonig-dev libuchardet-dev libunrar-dev libarchive-dev libminizip-dev libfreetype-dev libtinyxml2-dev libavutil-dev libavfilter-dev libavformat-dev libavcodec-dev libswscale-dev libswresample-dev libvorbis-dev libopus-dev libopusfile-dev libopenal-dev libwebp-dev libjxr-dev libopencv-dev libhwy-dev libboost-iostreams-dev libargparse-dev
