@@ -1,3 +1,43 @@
+# KrKr2-Next_fork2
+[WIP] My second fork of KrKr2-Next, based on AveyondFly/KrKr2-Next  
+
+## How to build for Ubuntu 25.04 in VMware
+* sudo apt install git lftp gcc g++ make cmake gedit bison pkg-config 
+* sudo apt install libsdl2-dev libboost-dev libboost-locale-dev libfmt-dev libspdlog-dev libonig-dev libuchardet-dev libunrar-dev libarchive-dev libminizip-dev libfreetype-dev libtinyxml2-dev libavutil-dev libavfilter-dev libavformat-dev libavcodec-dev libswscale-dev libswresample-dev libvorbis-dev libopus-dev libopusfile-dev libopenal-dev libwebp-dev libjxr-dev libopencv-dev libhwy-dev libboost-iostreams-dev libargparse-dev
+* sudo apt install libturbojpeg0-dev 
+* (x) sudo apt install libjpeg-dev 
+* mkdir build
+* cd build
+* cmake ..
+* make -j8
+* make VERBOSE=1
+* ./krkr2 `realpath ../data.xp3`
+* gdb --args ./krkr2 `realpath ../data.xp3`
+
+## weibo record
+```
+AveyondFly/KrKr2-Next研究。我还在研究中，好像是kk大佬的修改版代码，我感觉好像不需要vcpkg就能编译，
+用ubuntu 25.04尝试编译它，不过暂时看来需要改很多代码才行，因为里面涉及到很多depend库ubuntu
+是没有的或者不兼容（例如ffmpeg），我尽量试试，实在不行可能要大幅度改动甚至移除一些depend
+（虽然最后我也会这样做的，即便能编译）
+
+AveyondFly/KrKr2-Next研究。大概可以编译出来了linux版（只是linux版，我是在ubuntu 25.04下编译），
+不过因为我改了一些地方（ffmpeg以外），所以暂时还不能运行，如果我把libjpeg的链接问题解决了，
+应该就可以跑起来了。表面上这个代码来源于reAAAq/KrKr2-Next，但改动很大，很有可能是接近于
+xiaocongyu66/krkr2-tools，当然这个项目本身也是比较特别，可以单个拿出来研究，
+有些功能和其他的区别还是比较大的，例如它可以输出crash的调用栈，即便没有gdb
+
+AveyondFly/KrKr2-Next研究。最终话，如果libjpeg和libturbojpeg有链接错误（出现在LoadJPEG.cpp），
+则链接so文件完整路径名即可（我写在CMakeList.txt里面，用完整路径，可以去掉后面的版本号，
+直接libjpeg.so和libturbojpeg.so的完整路径即可），我有时间放到gh上，
+因为我可能以后会改成makefile编译和去掉一些depend库，但现在还没做，
+所以不在fork修改，而是另外建一个仓库，但目前没有对代码做很大的修改
+```
+
+======
+
+## Original README
+
 <p align="center">
   <h1 align="center">KrKr2 Next</h1>
   <p align="center">基于 Flutter 重构的下一代 KiriKiri2 跨平台模拟器</p>
