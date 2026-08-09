@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "krkr2-rocknix-dependencies",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "7zip",
+    "highway",
+    "jxrlib",
+    "minizip",
+    {
+      "name": "opencv4",
+      "default-features": false,
+      "features": [
+        "openmp"
+      ]
+    },
+    "spdlog",
+    "uchardet",
+    "unrar",
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    }
+  ]
+}
