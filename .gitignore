@@ -15,7 +15,7 @@ vcpkg_installed/
 .gradle/
 .act/
 .devtools
-*.md
+#*.md
 *.lock
 /stats_server
 local.properties
