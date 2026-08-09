@@ -14,8 +14,10 @@
 * cmake ..
 * make -j8
 * make VERBOSE=1
-* ./krkr2 `realpath ../data.xp3`
-* gdb --args ./krkr2 `realpath ../data.xp3`
+```
+./krkr2 `realpath ../data.xp3`
+gdb --args ./krkr2 `realpath ../data.xp3`
+```
 
 ## weibo record
 ```
