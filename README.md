@@ -19,6 +19,8 @@
 gdb --args ./krkr2 `realpath ../data.xp3`
 ```
 
+## Cmake failed for Xubuntu 20.04  
+* cmake failed, KrKr2-Next_fork2_v11_failed_xubuntu20.tar.gz  
 
 ## weibo record
 ```
