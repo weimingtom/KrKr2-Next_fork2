@@ -19,6 +19,7 @@
 gdb --args ./krkr2 `realpath ../data.xp3`
 ```
 
+
 ## weibo record
 ```
 AveyondFly/KrKr2-Next研究。我还在研究中，好像是kk大佬的修改版代码，我感觉好像不需要vcpkg就能编译，
